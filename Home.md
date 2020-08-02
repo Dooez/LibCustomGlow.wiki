@@ -13,4 +13,4 @@ Added bling:
 
 ![Bling](https://i.imgur.com/e9X5DJw.gif)
 
-Too many options![](https://i.imgur.com/F7QkqCY.png)
+Too many options![](https://i.imgur.com/DOgOfKR.png)
