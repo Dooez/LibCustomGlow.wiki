@@ -1,6 +1,6 @@
 Welcome to the LibCustomGlow wiki!
 
-Changes:
+### Changes:
 
 Updated Pixel Glow:
 
