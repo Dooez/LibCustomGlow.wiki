@@ -72,6 +72,7 @@ Options for new glow (BorderPulse temporary name):
 * xOffset
 * yOffset
 * frameLevel
+
 BorderPulse_Stop(region, key, force)
 * force stops the glow without waiting for the period
 
