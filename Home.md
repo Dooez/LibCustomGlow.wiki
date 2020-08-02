@@ -41,7 +41,7 @@ Options for updated Pixel Glow (function name is temporary)
 * key --Key, allows to apply multiple glows
 * xOffset
 * yOffset
-* frameLevel = nil
+* frameLevel
 
 PixelGlow_Stop(region, key, force)
 * force stops the glow without waiting for the period
