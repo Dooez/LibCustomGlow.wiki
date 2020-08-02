@@ -81,6 +81,7 @@ BorderPulse_Stop(region, key, force)
 ### Bling
 Bling(r, options)
 Options for bling (name temporary(?)):
+* template -- string, name of template (at the moment only default)
 * flash --string, type of flash, currently only "split" and "shutter"
 * startPoint --string, any of the 8 points besides "CENTER"
 * color = {r, g, b, a} --Color of flash and tails
