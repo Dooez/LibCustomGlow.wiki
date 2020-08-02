@@ -81,26 +81,6 @@ BorderPulse_Stop(region, key, force)
 ### Bling
 Bling(r, options)
 Options for bling (name temporary(?)):
-* template -- string, name of template (at the moment only default)
-* N -- Number of lines, one, two or four
-* th -- Thickness of lines
-* startPoint --Any of 8 points except "CENTER", string
-* clockwise --Direction of rotation, boolean
-* mirror -- Mirror the lines, boolean
-* frequency --Frequency of pulsations
-* sine --Changes lin movement to be sinusoidal
-* color = {r, g, b, a} --Color of lines 
-* gradient {color1, color2, ... colorN} --Sets gradient along the perimeter starting from topright corner
-* gradientFrequency --Gradient rotation frequency
-* startBling --Show bling at start, boolean
-* repeatBling --Repeat bling when glow is reapplyed, boolean
-* forceEnd --End without waiting for the period, boolean
-* blingOptions --Options for bling, table, look bling options
-* key --Key, allows to apply multiple glows
-* xOffset
-* yOffset
-* frameLevel
-
 * flash --string, type of flash, currently only "split" and "shutter"
 * startPoint --string, any of the 8 points besides "CENTER"
 * color = {r, g, b, a} --Color of flash and tails
