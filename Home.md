@@ -16,6 +16,7 @@ Added bling:
 Too many options!![](https://i.imgur.com/F7QkqCY.png)
 
 For ease of use options are passed as a table. All fields are optional, missing fields will be used from default template
+If you have desire you can suggest possible templates.
 
 ***
 
