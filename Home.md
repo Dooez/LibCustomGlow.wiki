@@ -81,7 +81,7 @@ BorderPulse_Stop(region, key, force)
 ![Bling](https://i.imgur.com/e9X5DJw.gif)
 
 ### Bling
-Bling(r, options)
+Bling(region, options)
 Options for bling (name temporary(?)):
 * template -- string, name of template (at the moment only default)
 * flash --string, type of flash, currently only "split" and "shutter"
