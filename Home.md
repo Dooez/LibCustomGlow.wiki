@@ -13,8 +13,9 @@ Added bling:
 
 ![Bling](https://i.imgur.com/e9X5DJw.gif)
 
-Too many options!![](https://i.imgur.com/DOgOfKR.png)
-Options are passed as a table.
+Too many options!![](https://i.imgur.com/F7QkqCY.png)
+
+For ease of use options are passed as a table. All fields are optional, missing fields will be used from default template
 
 ***
 
