@@ -1,6 +1,7 @@
 Welcome to the LibCustomGlow wiki!
 
 Changes:
+
 Updated Pixel Glow:
 
 ![Updated Pixel Glow](https://i.imgur.com/lqXTkDC.gif)
