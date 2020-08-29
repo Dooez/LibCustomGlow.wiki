@@ -17,7 +17,15 @@ Added bling:
 Too many options!![](https://i.imgur.com/F7QkqCY.png)
 
 For ease of use options are passed as a table. All fields are optional, missing fields will be used from default template
-If you have desire you can suggest possible templates. And better names for new stuff
+GetGlows() - returns table with all glow parameters, containing:
+* name - Localised name,
+* desc - Localised description,
+* default - table with default argument values,
+* start - start function,
+* stop - stop function,
+* args - table with input arguments for glow.
+      Most glow arguments are presented in a [AceConfig](https://www.wowace.com/projects/ace3/pages/ace-config-3-0-options-tables) style with the only exception of gradient.
+
 
 ***
 
@@ -49,10 +57,10 @@ PixelGlow_Stop(region, key, force)
 
 ***
 
-![New Glow](https://i.imgur.com/bbQiRzL.gif)
-### New Glow
+![Border Pulse Glow](https://i.imgur.com/bbQiRzL.gif)
+### Border Pulse Glow
 BorderPulse_Start(region, options)
-Options for new glow (BorderPulse temporary name):
+Options for new glow:
 * template -- string, name of template (at the moment only default)
 * N -- Number of lines, one, two or four
 * th -- Thickness of lines
@@ -82,7 +90,7 @@ BorderPulse_Stop(region, key, force)
 
 ### Bling
 Bling(region, options)
-Options for bling (name temporary(?)):
+Options for bling:
 * template -- string, name of template (at the moment only default)
 * flash --string, type of flash, currently only "split" and "shutter"
 * startPoint --string, any of the 8 points besides "CENTER"
