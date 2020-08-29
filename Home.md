@@ -24,7 +24,7 @@ GetGlows() - returns table with all glow parameters, containing:
 * start - start function,
 * stop - stop function,
 * args - table with input arguments for glow.
-      Most glow arguments are presented in a [AceConfig](https://www.wowace.com/projects/ace3/pages/ace-config-3-0-options-tables) style with the only exception of gradient.
+     > Most glow arguments are presented in a [AceConfig](https://www.wowace.com/projects/ace3/pages/ace-config-3-0-options-tables) style with the only exception of gradient.
 
 
 ***
